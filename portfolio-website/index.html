@@ -1,0 +1,798 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bhavya Jain | Portfolio</title>
+    <link rel="stylesheet" href="index.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+</head>
+
+<body>
+    <canvas id="spark-canvas"></canvas>
+    <header id="navbar">
+        <a href="#home" class="logo">Bhavya.</a>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#training">Training</a></li>
+                <li><a href="#certificates">Certificates</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="bhavya cv.pdf" class="nav-resume-btn" download>Resume <svg
+                            xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            style="vertical-align: text-top; margin-left: 4px;">
+                            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                            <polyline points="7 10 12 15 17 10"></polyline>
+                            <line x1="12" y1="15" x2="12" y2="3"></line>
+                        </svg></a></li>
+            </ul>
+        </nav>
+        <div class="menu-toggle">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="hero-content reveal">
+                <p class="subtitle">Welcome to my portfolio</p>
+                <h1 class="title">Hi, I'm <span class="highlight">Bhavya Jain</span></h1>
+                <p class="description">
+                    Crafting seamless and scalable web applications from frontend to backend<br>
+                    <span class="dynamic-text-wrapper"><span class="highlight typing-text"></span><span
+                            class="cursor"></span></span>
+                </p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn primary">View My Work</a>
+                    <a href="bhavya cv.pdf" class="btn secondary" download>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            style="margin-right: 6px; vertical-align: text-bottom;">
+                            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                            <polyline points="7 10 12 15 17 10"></polyline>
+                            <line x1="12" y1="15" x2="12" y2="3"></line>
+                        </svg>Download Resume
+                    </a>
+                    <a href="#contact" class="btn secondary">Contact Me</a>
+                </div>
+            </div>
+            <div class="hero-shapes">
+                <div class="shape shape-1"></div>
+                <div class="shape shape-2"></div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about">
+            <h2 class="section-title reveal">About <span class="highlight">Me</span></h2>
+            <div class="about-container reveal">
+                <div class="about-text">
+                    <p>I am a Computer Science Engineering student and a passionate Full Stack Developer with a strong
+                        interest in building scalable and user-centric web applications. I enjoy transforming ideas into
+                        real-world digital solutions by combining efficient backend systems with intuitive frontend
+                        experiences.</p>
+                    <p>My technical expertise spans across modern web technologies, including the MERN stack and
+                        Laravel, enabling me to develop robust, end-to-end applications. I am proficient in JavaScript,
+                        PHP, and Java, and have hands-on experience designing RESTful APIs, managing databases, and
+                        creating responsive user interfaces.</p>
+                    <p>I have worked on projects ranging from dynamic web platforms to full-stack applications, focusing
+                        on performance, clean architecture, and seamless user experience. I am constantly exploring new
+                        technologies and improving my development skills to build impactful and scalable solutions.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills">
+            <h2 class="section-title reveal">My <span class="highlight">Skills</span></h2>
+            <div class="skills-container reveal">
+                <div class="skill-category">
+                    <div class="skill-card-inner">
+                        <div class="skill-card-front">
+                            <div class="floating-icons">
+                                <span class="float-icon float-1">{ }</span>
+                                <span class="float-icon float-2">&lt;/&gt;</span>
+                                <span class="float-icon float-3">( )</span>
+                            </div>
+                            <div class="skill-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round">
+                                    <polyline points="16 18 22 12 16 6"></polyline>
+                                    <polyline points="8 6 2 12 8 18"></polyline>
+                                </svg>
+                            </div>
+                            <h3>Languages</h3>
+                            <p>Java, JavaScript, PHP, HTML, CSS</p>
+                        </div>
+                        <div class="skill-card-back">
+                            <h3>Languages</h3>
+                            <div class="tech-icons-grid">
+                                <div class="tech-item"><i class="devicon-java-plain colored"></i><span>Java</span>
+                                </div>
+                                <div class="tech-item"><i
+                                        class="devicon-javascript-plain colored"></i><span>JavaScript</span>
+                                </div>
+                                <div class="tech-item"><i class="devicon-php-plain colored"></i><span>PHP</span>
+                                </div>
+                                <div class="tech-item"><i class="devicon-html5-plain colored"></i><span>HTML</span>
+                                </div>
+                                <div class="tech-item"><i class="devicon-css3-plain colored"></i><span>CSS</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <div class="skill-card-inner">
+                        <div class="skill-card-front">
+                            <div class="floating-icons">
+                                <span class="float-icon float-1">⚙️</span>
+                                <span class="float-icon float-2">🔧</span>
+                                <span class="float-icon float-3">📊</span>
+                            </div>
+                            <div class="skill-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round">
+                                    <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                                    <line x1="8" y1="21" x2="16" y2="21"></line>
+                                    <line x1="12" y1="17" x2="12" y2="21"></line>
+                                </svg>
+                            </div>
+                            <h3>Tools & Platforms</h3>
+                            <p>React.js, Node.js, Express.js, Tailwind CSS, MongoDB, MySQL, GitHub</p>
+                        </div>
+                        <div class="skill-card-back">
+                            <h3>Tools & Platforms</h3>
+                            <div class="tech-icons-grid">
+
+                                <div class="tech-item">
+                                    <i class="devicon-react-original colored"></i>
+                                    <span>React.js</span>
+                                </div>
+
+                                <div class="tech-item">
+                                    <i class="devicon-nodejs-plain colored"></i>
+                                    <span>Node.js</span>
+                                </div>
+
+                                <div class="tech-item">
+                                    <i class="devicon-express-original colored"></i>
+                                    <span>Express.js</span>
+                                </div>
+
+                                <div class="tech-item">
+                                    <i class="devicon-tailwindcss-plain colored"></i>
+                                    <span>Tailwind CSS</span>
+                                </div>
+
+                                <div class="tech-item">
+                                    <i class="devicon-mongodb-plain colored"></i>
+                                    <span>MongoDB</span>
+                                </div>
+
+                                <div class="tech-item">
+                                    <i class="devicon-mysql-plain colored"></i>
+                                    <span>MySQL</span>
+                                </div>
+
+                                <div class="tech-item">
+                                    <i class="devicon-github-original"></i>
+                                    <span>GitHub</span>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <div class="skill-card-inner">
+                        <div class="skill-card-front">
+                            <div class="floating-icons">
+                                <span class="float-icon float-1">💡</span>
+                                <span class="float-icon float-2">💬</span>
+                                <span class="float-icon float-3">🤝</span>
+                            </div>
+                            <div class="skill-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round">
+                                    <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                                    <circle cx="9" cy="7" r="4"></circle>
+                                    <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                                    <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                                </svg>
+                            </div>
+                            <h3>Soft Skills</h3>
+                            <p>Problem-Solving, Team Collaboration, Adaptability, Time Management, Accountability</p>
+                        </div>
+                        <div class="skill-card-back">
+                            <h3>Soft Skills</h3>
+                            <div class="tech-icons-grid" style="gap: 1rem; margin-top: 1rem;">
+
+                                <div class="tech-item">
+                                    <span style="font-size:1.8rem;margin-bottom:0.2rem;">🧩</span>
+                                    <span>Problem Solving</span>
+                                </div>
+
+                                <div class="tech-item">
+                                    <span style="font-size:1.8rem;margin-bottom:0.2rem;">🤝</span>
+                                    <span>Team Collaboration</span>
+                                </div>
+
+                                <div class="tech-item">
+                                    <span style="font-size:1.8rem;margin-bottom:0.2rem;">🔄</span>
+                                    <span>Adaptability</span>
+                                </div>
+
+                                <div class="tech-item">
+                                    <span style="font-size:1.8rem;margin-bottom:0.2rem;">⏱️</span>
+                                    <span>Time Management</span>
+                                </div>
+
+                                <div class="tech-item">
+                                    <span style="font-size:1.8rem;margin-bottom:0.2rem;">✅</span>
+                                    <span>Accountability</span>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects">
+            <h2 class="section-title reveal">Featured <span class="highlight">Projects</span></h2>
+            <div class="project-grid reveal">
+                <div class="project-card">
+                    <div class="project-card-inner">
+                        <div class="project-card-front">
+                            <img src="images/online.png" alt="Online Examination System" class="project-img">
+                            <div class="project-info">
+                                <h3>Online Examination System</h3>
+                                <p class="project-tech">React.js | Node.js</p>
+                                <ul class="project-desc">
+                                    <li>Developed a role-based online examination platform enabling secure access for
+                                        students and administrators using JWT authentication.</li>
+                                    <li>Implemented timed assessments with automatic submission, dynamic question
+                                        handling, and real-time result computation.</li>
+                                    <li>Designed scalable REST APIs and optimized MongoDB schemas with validation to
+                                        ensure data integrity and performance.</li>
+                                </ul>
+                                <div class="project-links">
+                                    <a href="https://github.com/Bhavya2114/Online-Examination-System" target="_blank"
+                                        class="icon-link github-link" title="GitHub Repository">
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="22"
+                                            height="22" fill="currentColor">
+                                            <path
+                                                d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" />
+                                        </svg>
+                                    </a>
+                                    <button class="flip-btn front-flip"
+                                        onclick="this.closest('.project-card').classList.add('flipped')">
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                                            stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                            stroke-linejoin="round">
+                                            <line x1="5" y1="12" x2="19" y2="12"></line>
+                                            <polyline points="12 5 19 12 12 19"></polyline>
+                                        </svg>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-card-back">
+                            <button class="flip-btn back-flip"
+                                onclick="this.closest('.project-card').classList.remove('flipped')">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                                    stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round">
+                                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                                    <polyline points="12 5 19 12 12 19"></polyline>
+                                </svg>
+                            </button>
+                            <div class="project-back-content">
+                                <h4><span class="f-icon">✨</span> Key Features</h4>
+                                <ul class="feature-list">
+                                    <li><span class="f-icon">🔐</span> Role-based authentication for Admin and Students
+                                    </li>
+                                    <li><span class="f-icon">📝</span> Timed exams with automatic submission</li>
+                                    <li><span class="f-icon">📚</span> Dynamic question generation and management</li>
+                                    <li><span class="f-icon">📊</span> Real-time result computation and evaluation</li>
+                                    <li><span class="f-icon">⚡</span> Optimized database for efficient data handling
+                                    </li>
+                                    <li><span class="f-icon">🔗</span> RESTful APIs for seamless communication</li>
+                                    <li><span class="f-icon">🧑‍💻</span> User-friendly interface for smooth exam
+                                        experience</li>
+                                </ul>
+                                <h4><span class="f-icon">🛠️</span> Tech Stack</h4>
+                                <div class="tech-pill-container">
+                                    <span class="tech-pill">⚛️ React.js</span>
+                                    <span class="tech-pill">🟩 Node.js</span>
+                                    <span class="tech-pill">🚀 Express.js</span>
+                                    <span class="tech-pill">🍃 MongoDB</span>
+                                    <span class="tech-pill">🔐 JWT</span>
+                                    <span class="tech-pill">🎨 Tailwind CSS</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-card-inner">
+                        <div class="project-card-front">
+                            <img src="images/medlink.png" alt="MEDLINK" class="project-img">
+                            <div class="project-info">
+                                <h3>MEDLINK (Doctor Appointment Management System)</h3>
+                                <p class="project-tech">React.js | Node.js</p>
+                                <ul class="project-desc">
+                                    <li>Developed a full-stack healthcare platform enabling patients to seamlessly book,
+                                        reschedule, and cancel appointments.</li>
+                                    <li>Implemented secure authentication using JWT with role-based dashboards for
+                                        Admin, Doctor, and Patient.</li>
+                                    <li>Designed and integrated REST APIs with optimized MongoDB schemas to ensure
+                                        efficient data handling and validation.
+                                    </li>
+                                    <li>Integrated payment functionality to support smooth and secure transaction
+                                        processing.</li>
+                                </ul>
+                                <div class="project-links">
+                                    <a href="https://github.com/Bhavya2114/Doctor-appointment-management-system"
+                                        target="_blank" class="icon-link github-link" title="GitHub Repository">
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="22"
+                                            height="22" fill="currentColor">
+                                            <path
+                                                d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" />
+                                        </svg>
+                                    </a>
+                                    <button class="flip-btn front-flip"
+                                        onclick="this.closest('.project-card').classList.add('flipped')">
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                                            stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                            stroke-linejoin="round">
+                                            <line x1="5" y1="12" x2="19" y2="12"></line>
+                                            <polyline points="12 5 19 12 12 19"></polyline>
+                                        </svg>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-card-back">
+                            <button class="flip-btn back-flip"
+                                onclick="this.closest('.project-card').classList.remove('flipped')">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                                    stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round">
+                                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                                    <polyline points="12 5 19 12 12 19"></polyline>
+                                </svg>
+                            </button>
+                            <div class="project-back-content">
+                                <h4><span class="f-icon">🔍</span> Key Features</h4>
+                                <ul class="feature-list">
+                                    <li><span class="f-icon">📅</span> Appointment booking, rescheduling, and
+                                        cancellation system</li>
+                                    <li><span class="f-icon">👨‍⚕️</span> Role-based dashboards for Admin, Doctor, and
+                                        Patient</li>
+                                    <li><span class="f-icon">🔐</span> Secure authentication using JWT</li>
+                                    <li><span class="f-icon">💳</span> Integrated payment system for seamless
+                                        transactions</li>
+                                    <li><span class="f-icon">⚡</span> Optimized database schema for efficient data
+                                        handling</li>
+                                    <li><span class="f-icon">🔗</span> RESTful APIs for smooth frontend-backend
+                                        communication</li>
+                                </ul>
+                                <h4><span class="f-icon">🛠️</span> Tech Stack</h4>
+                                <div class="tech-pill-container">
+                                    <span class="tech-pill">⚛️ React.js</span>
+                                    <span class="tech-pill">🟩 Node.js</span>
+                                    <span class="tech-pill">🚀 Express.js</span>
+                                    <span class="tech-pill">🍃 MongoDB</span>
+                                    <span class="tech-pill">🔐 JWT</span>
+                                    <span class="tech-pill">🎨 Tailwind CSS</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-card-inner">
+                        <div class="project-card-front">
+                            <img src="images/eventmanagement.png" alt="Event Management System" class="project-img">
+                            <div class="project-info">
+                                <h3>Event Management System</h3>
+                                <p class="project-tech">Java</p>
+                                <ul class="project-desc">
+                                    <li>Developed an event management system to streamline event scheduling, participant
+                                        registration, and coordination.</li>
+                                    <li>Implemented efficient data handling using core data structures like arrays,
+                                        linked lists, and hash maps.
+                                    </li>
+                                    <li>Applied object-oriented programming along with sorting and searching algorithms
+                                        to improve system performance and data retrieval speed.
+                                    </li>
+                                </ul>
+                                <div class="project-links">
+                                    <a href="https://github.com/Bhavya2114/Event-reminder" target="_blank"
+                                        class="icon-link github-link" title="GitHub Repository">
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="22"
+                                            height="22" fill="currentColor">
+                                            <path
+                                                d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" />
+                                        </svg>
+                                    </a>
+                                    <button class="flip-btn front-flip"
+                                        onclick="this.closest('.project-card').classList.add('flipped')">
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                                            stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                            stroke-linejoin="round">
+                                            <line x1="5" y1="12" x2="19" y2="12"></line>
+                                            <polyline points="12 5 19 12 12 19"></polyline>
+                                        </svg>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-card-back">
+                            <button class="flip-btn back-flip"
+                                onclick="this.closest('.project-card').classList.remove('flipped')">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                                    stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round">
+                                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                                    <polyline points="12 5 19 12 12 19"></polyline>
+                                </svg>
+                            </button>
+                            <div class="project-back-content">
+                                <h4><span class="f-icon">🧠</span> Key Features</h4>
+                                <ul class="feature-list">
+                                    <li><span class="f-icon">📅</span> Efficient event scheduling and management</li>
+                                    <li><span class="f-icon">👥</span> Participant registration and tracking system</li>
+                                    <li><span class="f-icon">⚡</span> Fast data retrieval using optimized data
+                                        structures</li>
+                                    <li><span class="f-icon">🔍</span> Sorting and searching for quick event operations
+                                    </li>
+                                </ul>
+                                <h4><span class="f-icon">🛠️</span> Tech Stack</h4>
+                                <div class="tech-pill-container">
+                                    <span class="tech-pill">☕ Java</span>
+                                    <span class="tech-pill">🧠 OOP Concepts</span>
+                                    <span class="tech-pill">📊 Data Structures</span>
+                                    <span class="tech-pill">🔍 Algorithms</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-card-inner">
+                        <div class="project-card-front">
+                            <img src="images/studyplatform.png" alt="E-Learning Platform" class="project-img">
+                            <div class="project-info">
+                                <h3>E-Learning Platform</h3>
+                                <p class="project-tech">PHP | MySQL | JavaScript | HTML | CSS</p>
+                                <ul class="project-desc">
+                                    <li>Developed a full-stack e-learning platform enabling seamless course uploads and
+                                        uninterrupted video streaming for students.</li>
+                                    <li>
+                                        Integrated a secure backend using MySQL for efficient user data management and
+                                        content delivery.
+                                    </li>
+                                    <li>
+                                        Enhanced learning accessibility by providing structured media access and
+                                        improving overall user engagement.
+                                    </li>
+                                </ul>
+                                <div class="project-links">
+                                    <a href="https://github.com/Bhavya2114/Online-Group-Study-and-Collaboration-Portal"
+                                        target="_blank" class="icon-link github-link" title="GitHub Repository">
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="22"
+                                            height="22" fill="currentColor">
+                                            <path
+                                                d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" />
+                                        </svg>
+                                    </a>
+                                    <a href="https://www.youtube.com/watch?v=Zga7cuP_bGo" target="_blank"
+                                        class="icon-link youtube-link" title="YouTube Video">
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="22"
+                                            height="22" fill="currentColor">
+                                            <path
+                                                d="M23.498 6.186a2.997 2.997 0 0 0-2.11-2.12C19.61 3.5 12 3.5 12 3.5s-7.61 0-9.388.566a2.997 2.997 0 0 0-2.11 2.12C0 7.97 0 12 0 12s0 4.03.502 5.814a2.997 2.997 0 0 0 2.11 2.12C4.39 20.5 12 20.5 12 20.5s7.61 0 9.388-.566a2.997 2.997 0 0 0 2.11-2.12C24 16.03 24 12 24 12s0-4.03-.502-5.814zM9.75 15.02V8.98L15.5 12l-5.75 3.02z" />
+                                        </svg>
+                                    </a>
+                                    <button class="flip-btn front-flip"
+                                        onclick="this.closest('.project-card').classList.add('flipped')">
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                                            stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                            stroke-linejoin="round">
+                                            <line x1="5" y1="12" x2="19" y2="12"></line>
+                                            <polyline points="12 5 19 12 12 19"></polyline>
+                                        </svg>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-card-back">
+                            <button class="flip-btn back-flip"
+                                onclick="this.closest('.project-card').classList.remove('flipped')">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                                    stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round">
+                                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                                    <polyline points="12 5 19 12 12 19"></polyline>
+                                </svg>
+                            </button>
+                            <div class="project-back-content">
+                                <h4><span class="f-icon">🎯</span>Key Features</h4>
+                                <ul class="feature-list">
+                                    <li><span class="f-icon">📚</span> Structured course upload and content management
+                                        system</li>
+                                    <li><span class="f-icon">🔐</span> Secure user authentication and role-based access
+                                    </li>
+                                    <li><span class="f-icon">🎥</span> Smooth video and media delivery for uninterrupted
+                                        learning</li>
+                                    <li><span class="f-icon">📱</span> Fully responsive design for accessibility across
+                                        devices</li>
+                                    <li><span class="f-icon">⚡</span> Optimized backend performance for efficient data
+                                        handling</li>
+                                </ul>
+                                <h4><span class="f-icon">🛠️</span> Tech Stack</h4>
+                                <div class="tech-pill-container">
+                                    <span class="tech-pill">🐘 PHP</span>
+                                    <span class="tech-pill">🗄️ MySQL</span>
+                                    <span class="tech-pill">🟨 JavaScript</span>
+                                    <span class="tech-pill">🌐 HTML</span>
+                                    <span class="tech-pill">🎨 CSS</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Training Section -->
+        <section id="training" class="training">
+            <h2 class="section-title reveal">My <span class="highlight">Training</span></h2>
+            <div class="training-grid reveal">
+                <!-- Training 1 -->
+                <div class="training-card">
+                    <div class="train-header">
+                        <div class="train-icon-wrapper">
+                            <span class="train-icon">💻</span>
+                        </div>
+                        <div class="train-title-area">
+                            <h3>Data Structures and Algorithms</h3>
+                            <h4 class="train-institute">Cipher Schools</h4>
+                            <span class="train-date"><span class="icon">📅</span> Jun '25 - Jul '25</span>
+                        </div>
+                    </div>
+                    <div class="train-content">
+                        <ul class="train-list">
+                            <li>Strengthened problem-solving skills through hands-on implementation of core Java
+                                concepts.</li>
+                            <li>Explored data structures and applied OOP principles including inheritance and
+                                polymorphism.</li>
+                            <li>Implemented sorting and searching algorithms to improve efficiency and data handling
+                                performance.</li>
+                        </ul>
+                    </div>
+                    <a href="images/Summer Training certificate.pdf" target="_blank" class="btn secondary cert-btn"
+                        style="margin-top: 1.5rem;">View Certificate <svg xmlns="http://www.w3.org/2000/svg" width="16"
+                            height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round" style="margin-left:5px;">
+                            <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                            <polyline points="15 3 21 3 21 9"></polyline>
+                            <line x1="10" y1="14" x2="21" y2="3"></line>
+                        </svg></a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Certificates Section -->
+        <section id="certificates" class="certificates">
+            <h2 class="section-title reveal">My <span class="highlight">Certificates</span></h2>
+            <div class="cert-grid reveal">
+                <!-- Cert 1 -->
+                <div class="cert-card">
+                    <div class="cert-icon-area">
+                        <span class="cert-icon">🏅</span>
+                    </div>
+                    <div class="cert-info">
+                        <h3>Certification in ChatGPT-4 Prompt Engineering & Generative AI </h3>
+                        <p class="cert-issuer">Infosys Springboard &bull; July '25</p>
+                    </div>
+                    <a href="images/ChatGPT-4 Prompt Engineering ChatGPT Generative AI & LLM (1).pdf" target="_blank"
+                        class="btn secondary cert-btn">View Certificate
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            style="margin-left:5px;">
+                            <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                            <polyline points="15 3 21 3 21 9"></polyline>
+                            <line x1="10" y1="14" x2="21" y2="3"></line>
+                        </svg></a>
+                </div>
+
+                <!-- Cert 2 -->
+                <div class="cert-card">
+                    <div class="cert-icon-area">
+                        <span class="cert-icon">☁️</span>
+                    </div>
+                    <div class="cert-info">
+                        <h3>Cloud Computing</h3>
+                        <p class="cert-issuer">NPTEL &bull; Apr '25</p>
+                    </div>
+                    <a href="images/nptel.pdf" target="_blank" class="btn secondary cert-btn">View Certificate <svg
+                            xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            style="margin-left:5px;">
+                            <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                            <polyline points="15 3 21 3 21 9"></polyline>
+                            <line x1="10" y1="14" x2="21" y2="3"></line>
+                        </svg></a>
+                </div>
+                <!-- Cert 3 -->
+                <div class="cert-card">
+                    <div class="cert-icon-area">
+                        <span class="cert-icon">🏆</span>
+                    </div>
+                    <div class="cert-info">
+                        <h3>Community Development & Mental Health Awareness</h3>
+                        <p class="cert-issuer">Apna Ghar Ashram, Kota &bull; Jul '24</p>
+                    </div>
+                    <a href="images/cd.jpg" target="_blank" class="btn secondary cert-btn">View
+                        Certificate <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
+                            fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                            stroke-linejoin="round" style="margin-left:5px;">
+                            <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                            <polyline points="15 3 21 3 21 9"></polyline>
+                            <line x1="10" y1="14" x2="21" y2="3"></line>
+                        </svg></a>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section id="education" class="education">
+            <h2 class="section-title reveal"><span class="highlight">Education</span></h2>
+            <div class="education-grid reveal">
+                <div class="education-card">
+                    <div class="edu-icon-wrapper">
+                        <span class="edu-main-icon">🎓</span>
+                    </div>
+                    <div class="edu-content">
+                        <h3 class="edu-degree">Bachelor of Technology, Computer Science and Engineering</h3>
+                        <h4 class="edu-institute">Lovely Professional University</h4>
+                        <div class="edu-details">
+                            <div class="detail-item">
+                                <span class="d-icon">📍</span>
+                                <span>Phagwara, Punjab</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="d-icon">📅</span>
+                                <span>Aug '23 - Present</span>
+                            </div>
+                            <div class="detail-item highlight-item">
+                                <span class="d-icon">🎯</span>
+                                <span>CGPA: 7.45</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="education-card">
+                    <div class="edu-icon-wrapper">
+                        <span class="edu-main-icon">🏫</span>
+                    </div>
+                    <div class="edu-content">
+                        <h3 class="edu-degree">Intermediate (PCM)</h3>
+                        <h4 class="edu-institute">Arihant Public School</h4>
+                        <div class="edu-details">
+                            <div class="detail-item">
+                                <span class="d-icon">📍</span>
+                                <span>Kota, Rajasthan</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="d-icon">📅</span>
+                                <span>Mar '21 - May '22</span>
+                            </div>
+                            <div class="detail-item highlight-item">
+                                <span class="d-icon">📈</span>
+                                <span>Percentage: 75%</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="education-card">
+                    <div class="edu-icon-wrapper">
+                        <span class="edu-main-icon">🏫</span>
+                    </div>
+                    <div class="edu-content">
+                        <h3 class="edu-degree">Matriculation</h3>
+                        <h4 class="edu-institute">Disha Delphi Public School</h4>
+                        <div class="edu-details">
+                            <div class="detail-item">
+                                <span class="d-icon">📍</span>
+                                <span>Kota, Rajasthan</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="d-icon">📅</span>
+                                <span>Mar '19 - May '20</span>
+                            </div>
+                            <div class="detail-item highlight-item">
+                                <span class="d-icon">📈</span>
+                                <span>Percentage: 84%</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact">
+            <h2 class="section-title reveal">Get In <span class="highlight">Touch</span></h2>
+            <div class="contact-container reveal">
+                <p class="contact-text">'m currently seeking opportunities to work as a Full Stack Developer and build
+                    impactful web applications.
+                    Whether you have an idea, a project, or an opportunity, feel free to reach out!</p>
+
+                <div class="social-links"
+                    style="display: flex; justify-content: center; gap: 2rem; margin-bottom: 3rem;">
+                    <a href="mailto:jainbhavya2114@gmail.com" class="social-btn">📧 Email</a>
+                    <a href="https://www.linkedin.com/in/bhavya-jain-a2a926284/" target="_blank" class="social-btn">💼
+                        LinkedIn</a>
+                    <a href="https://github.com/Bhavya2114" target="_blank" class="social-btn">🐙 GitHub</a>
+                </div>
+
+                <form id="contact-form" class="contact-form">
+                    <div class="input-group">
+                        <input type="text" id="name" required placeholder="Name">
+                    </div>
+                    <div class="input-group">
+                        <input type="email" id="email" required placeholder="Email">
+                    </div>
+                    <div class="input-group">
+                        <textarea id="message" rows="5" required placeholder="Message"></textarea>
+                    </div>
+                    <button type="submit" class="btn primary submit-btn">Send Message</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- Gallery Modal -->
+    <div id="gallery-modal" class="modal-overlay">
+        <div class="modal-content">
+            <button id="close-modal" class="modal-close">&times;</button>
+            <div class="modal-carousel project-carousel"
+                style="height:100%; width:100%; border:none; background:transparent;">
+                <div id="modal-track" class="carousel-track"></div>
+                <button id="modal-prev" class="carousel-btn prev">&#10094;</button>
+                <button id="modal-next" class="carousel-btn next">&#10095;</button>
+                <div id="modal-nav" class="carousel-nav" style="bottom: -20px;"></div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; <span id="year"></span> Bhavya Jain. All rights reserved.</p>
+    </footer>
+
+    <script src="index.js"></script>
+</body>
+
+</html>
